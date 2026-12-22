@@ -12,7 +12,7 @@ Turn a draft into a scroll-led feature. Keep the words in editable Gutenberg blo
 <p align="center">
   <a href="https://github.com/paolodit/refresh-storyengine/raw/main/docs/demo/the-last-light.mp4"><strong>▶ Download film</strong> · 36s</a> &nbsp; · &nbsp;
   <a href="docs/demo/README.md"><strong>Try the offline story</strong></a> &nbsp; · &nbsp;
-  <a href="#installation"><strong>Install</strong></a> &nbsp; · &nbsp;
+  <a href="https://github.com/paolodit/refresh-storyengine/releases/download/v0.12.1/refresh-storyengine-0.12.1.zip"><strong>Download plugin ZIP</strong></a> &nbsp; · &nbsp;
   <a href="docs/editor.md">Editor’s guide</a>
 </p>
 
@@ -42,7 +42,7 @@ The example is fictional. We made it with **Preview locally**, three original AI
 
 Version: `0.12.1` · WordPress 6.2+ · PHP 7.4+ · No page builder required
 
-1. Get the **wordpress-plugin** artifact from a successful [main build](https://github.com/paolodit/refresh-storyengine/actions/workflows/checks.yml?query=branch%3Amain). Unpack the outer archive to find `refresh-storyengine-0.12.1.zip`. [Build locally](CONTRIBUTING.md) if you prefer.
+1. Download [refresh-storyengine-0.12.1.zip](https://github.com/paolodit/refresh-storyengine/releases/download/v0.12.1/refresh-storyengine-0.12.1.zip) from the [GitHub release](https://github.com/paolodit/refresh-storyengine/releases/tag/v0.12.1), or [build locally](CONTRIBUTING.md).
 2. In WordPress, choose **Plugins → Add New → Upload Plugin**. Upload the plugin ZIP and activate **Refresh StoryEngine**. The GitHub source archive is for development and the offline demo.
 3. On a test site, add **Refresh Story** and paste [the sample text](docs/demo/the-last-light.md). Choose **Preview locally**. For full-bleed imagery, use a full-width template.
 

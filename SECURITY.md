@@ -8,4 +8,4 @@ Keep provider keys in server configuration where possible. If a credential was e
 
 ## Before installing
 
-Use the plugin ZIP from this repository’s main build or build it yourself using [the packaging instructions](CONTRIBUTING.md). Back up the site and test on staging first. Use a maintained WordPress and PHP version. Minimum compatibility versions are not recommendations for a production host.
+Use the plugin ZIP from [GitHub Releases](https://github.com/paolodit/refresh-storyengine/releases) and compare the SHA-256 digest with the release notes, or build it yourself using [the packaging instructions](CONTRIBUTING.md). Back up the site and test on staging first. Use a maintained WordPress and PHP version. Minimum compatibility versions are not recommendations for a production host.
