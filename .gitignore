@@ -1,0 +1,57 @@
+# Local settings and provider credentials
+.env
+.env.*
+*.key
+*.pem
+*.pfx
+*.crt
+*.secrets.*
+wp-config*.php
+auth.json
+
+# Never publish local sites, preview runs or downloaded media
+/wp-*/
+/wordpress/
+/uploads/
+/tools/
+/audit/
+/baseline-*/
+/brief/
+/output/
+/dist/
+/build/
+*.zip
+*.sqlite*
+*.sql
+*.log
+*.bak
+*.tmp
+*.jpg
+*.jpeg
+*.webp
+*.png
+*.mp4
+*.mov
+*.html
+*.json
+
+# Reviewed, fictional documentation assets only.
+!/docs/demo/index.html
+!/docs/demo/skerry.webp
+!/docs/demo/mara.webp
+!/docs/demo/lens.webp
+!/docs/demo/cover.jpg
+!/docs/demo/interview.jpg
+!/docs/demo/lantern.jpg
+!/docs/demo/phone.jpg
+!/docs/demo/editor.jpg
+!/docs/demo/the-last-light.mp4
+
+# Development tools
+/node_modules/
+/vendor/
+.phpunit.result.cache
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

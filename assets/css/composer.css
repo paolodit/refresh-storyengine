@@ -1,0 +1,71 @@
+/* Editor only. The article itself uses edition.css in both contexts. */
+.rse-composer, .rse-compose-linked {
+	background: #faf8f2;
+	color: #162e3b;
+	padding: clamp(18px, 4vw, 46px);
+	border: 1px solid #dedbd3;
+	font: 15px/1.5 system-ui, sans-serif;
+}
+.rse-composer h2 { font: normal 40px/1.1 Georgia,serif; letter-spacing: -.04em; color: inherit; margin: 12px 0; }
+.rse-composer p { font: inherit; margin: 0 0 24px; }
+.rse-composer small { display: block; line-height: 1.6; color: #495e67; }
+.rse-compose-brand { text-transform: uppercase; letter-spacing: .17em; font: 600 11px/1.4 system-ui,sans-serif; color: #ae422d; }
+.rse-composer textarea { font: 17px/1.55 Georgia,serif; resize: vertical; }
+.rse-composer .components-base-control { margin-block: 1em; }
+.rse-compose-actions, .rse-review-top, .rse-compose-status { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.rse-review-top, .rse-compose-status { justify-content: space-between; }
+.rse-compose-actions { margin-block: 10px; }
+.rse-compose-actions img { width: 58px; height: 44px; object-fit: cover; }
+.rse-compose-linked { background: white; padding-block: 16px; border-top: none; }
+.rse-compose-linked summary, .rse-review summary { cursor: pointer; font-weight: 600; }
+.rse-compose-linked[open] summary { margin-bottom: 20px; }
+.components-modal__frame.rse-reading-modal { width: 96vw; max-width: 1760px; height: 94vh; max-height: 96vh; }
+.rse-reading-modal .components-modal__content { display: flex; flex-direction: column; }
+/* Newer WordPress modals wrap the children. Keep the preview in the available height. */
+@media (min-width: 781px) {
+	.rse-reading-modal .components-modal__content > .components-modal__children-container {
+		display: flex;
+		flex-direction: column;
+		flex: 1;
+		min-height: 0;
+	}
+}
+.rse-review { display: grid; grid-template-columns: minmax(0,1fr) clamp(250px,24vw,328px); background: #dce1e2; flex: 1; min-height: 0; }
+.rse-review iframe { width: 100%; height: 100%; border: none; display: block; margin-inline: auto; background: white; }
+.rse-review iframe.is-mobile { max-width: 390px; }
+.rse-review aside { overflow: auto; padding: 0 0 12px 20px; background: white; }
+.rse-review h3 { margin: 24px 0 16px; }
+.rse-review aside .components-base-control { margin-bottom: 16px; }
+.rse-review aside details { border-top: 1px solid #ddd; padding-block: 14px; }
+.rse-review aside { padding-inline-end: 12px; overflow-wrap: anywhere; }
+.rse-review aside summary { line-height: 1.45; color: #18323f; }
+.rse-review aside details:last-of-type { margin-bottom: 14px; border-bottom: 1px solid #ddd; }
+.rse-review .rse-direct { padding-block: 4px; margin-bottom: 12px; }
+.rse-review .rse-direct small { line-height: 1.6; color: #495e67; }
+.rse-review .rse-direct .components-base-control { margin-block: 12px; }
+.rse-review .components-select-control__input { text-overflow: ellipsis; }
+.rse-review .rse-frame-strip { display:flex; gap:5px; flex-wrap:wrap; }
+.rse-review .rse-frame-strip button { display:flex; gap:2px; padding:0; border:0; cursor:pointer; background:none; }
+.rse-review .rse-frame-strip button:hover { outline:2px solid #1b5864; }
+.rse-review .rse-frame-strip img { width:59px; height:55px; object-fit:cover; }
+.rse-review .rse-picture-list p { font-size:13px; line-height:1.45; }
+.rse-review aside[inert] { pointer-events:none; opacity:.6; }
+.rse-composer .rse-library-only,.rse-compare-tip { color:#405969; font-size:13px; }
+.rse-saved-preview,.rse-research { padding:14px; background:#e8f0ed; color:#123b38; }
+.rse-saved-preview { display:flex; gap:10px; align-items:center; flex-wrap:wrap; }
+.rse-saved-preview span { margin-inline-end:auto; }
+.rse-research p { margin:6px 0 0; font:13px/1.4 system-ui,sans-serif; }
+.rse-sources { margin-inline-start:1.25em; font-size:12px; }
+.rse-comparison { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); min-height:0; flex:1; gap:1px; background:#9caeae; }
+.rse-comparison-pane { display:flex; flex-direction:column; background:#faf8f2; min-height:0; }
+.rse-comparison-pane .rse-review-top { padding:8px 12px; color:#16383b; }
+.rse-comparison-pane iframe { display:block; width:100%; flex:1; min-height:0; border:0; background:white; }
+@media (max-width: 780px) {
+	.rse-comparison { display:block; flex:none; }
+	.rse-comparison-pane { height:62vh; }
+	.rse-review { display: block; flex: none; }
+	.rse-review iframe { height: 58vh; }
+	.rse-review aside { padding: 12px; }
+	.rse-review-top { margin-block-start: 8px; }
+	.rse-review-top .rse-compose-actions { gap: 4px; }
+}

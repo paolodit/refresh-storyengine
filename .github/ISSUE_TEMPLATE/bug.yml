@@ -1,0 +1,39 @@
+name: Report a bug
+description: Reproduce a problem with a synthetic article on a test site.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This report will be public. For a possible vulnerability, stop here and use [private reporting](https://github.com/paolodit/refresh-storyengine/security/advisories/new).
+        Please use [the fictional sample](https://github.com/paolodit/refresh-storyengine/tree/main/docs/demo). Do not attach logs, settings exports, keys, real manuscripts, personal information or site addresses.
+  - type: input
+    id: versions
+    attributes:
+      label: Plugin, WordPress and PHP versions
+    validations:
+      required: true
+  - type: dropdown
+    id: flow
+    attributes:
+      label: Where does it happen?
+      options:
+        - Local Gutenberg preview
+        - AI planning or photography
+        - Inserted blocks or reader
+        - Reusable story or shortcode
+        - Installation or packaging
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to reproduce it
+      description: Include the theme type, browser and screen size if layout is involved.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What did you expect, and what happened instead?
+    validations:
+      required: true

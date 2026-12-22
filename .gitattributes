@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.woff2 binary
+*.zip binary
+*.jpg binary
+*.webp binary
+*.mp4 binary
+docs/demo/** linguist-documentation

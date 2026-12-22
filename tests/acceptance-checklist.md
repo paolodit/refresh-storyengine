@@ -1,0 +1,69 @@
+# Refresh StoryEngine Acceptance Checklist
+
+- [ ] With AI configured, preview a new article without direction. Check the automatic sequence, remove a photo, replace a second and confirm the saved blocks match the preview.
+- [ ] With photography off, no thumbnails or stock queries leave the site. With no eligible images, text still works. A local preview must not call providers.
+- [ ] With stock configured, check that preview does not import files. Approve only active photos. Confirm Pexels imports and Unsplash stays linked with profile attribution. Reject expired, other-user and unapproved selections.
+- [ ] Run Library only and Stock only on the same article. Check the reported searches and sources. Verify no local thumbnails are read in Stock only, including during an outage.
+- [ ] Compare by chapter. Switch between versions without additional API calls, insert just one and confirm the saved photos and repeated cover match. Editing the text should clear the comparison.
+- [ ] In Mixed, simulate a slow or missing provider. Check that other eligible photographs or text-only layout remain usable.
+
+- [ ] In a post with blocks before and after Refresh Story, paste an article with three chapters and an attributed quote. Preview locally in Cinematic and switch to Paper and back without a new request.
+- [ ] Pick a cover and a second image for a backdrop. Try split interview, inline image, a manual words-only scene and phone framing. On scroll the backdrop dissolves and the quote remains readable.
+- [ ] Check that Pause/Resume preserves the reading position. Test chapter navigation, keyboard access and reduced motion. With JS disabled all source passages and attributions are visible in order.
+- [ ] Check video poster fallback, offscreen pause and no playback with reduced motion or mobile video disabled.
+- [ ] Insert, save and reopen: only core blocks in the replacement group, no invalid blocks, neighbours unchanged, source order intact. Existing Paper posts and shortcode stories still render.
+
+- [ ] Plugin activates cleanly.
+- [ ] Admin menu appears as StoryEngine.
+- [ ] Settings page saves OpenAI, Pexels, and Unsplash keys securely.
+- [ ] Setup wizard saves provider keys, brand defaults, media defaults, motion defaults, and safety settings.
+- [ ] Setup wizard can seed a draft demo StoryEngine story.
+- [ ] Setup wizard can seed a draft all-module QA StoryEngine story.
+- [ ] Setup wizard can create a private all-module test post.
+- [ ] API connection test buttons work for OpenAI, Pexels, and Unsplash.
+- [ ] `POST /create-all-modules-demo` creates or reuses the all-module story and returns private post links.
+- [ ] `POST /generate-module` returns a valid starter payload for each of the 26 module types.
+- [ ] Module Library lists all 26 module definitions and guidance.
+- [ ] A StoryEngine Story can be created manually.
+- [ ] Advanced story JSON can be inspected and edited without being presented as a site-transfer workflow.
+- [ ] A finished story exports as a StoryEngine ZIP containing source copy, schema, attribution, and referenced local images.
+- [ ] The LinkedIn Article Pack is absent from drafts and appears only after the story is published with every media decision complete.
+- [ ] Copy formatted article places LinkedIn-compatible rich text and numbered media markers on the clipboard.
+- [ ] The LinkedIn ZIP contains article copy, publishing fields, a guided sequence, and consistently numbered media or source sidecars.
+- [ ] Importing a StoryEngine ZIP creates a new draft, copies local images, and remaps every destination attachment ID.
+- [ ] Story packages do not transfer provider keys, global settings, users, logs, or publishing state.
+- [ ] Invalid, oversized, or path-traversing story package archives are rejected.
+- [ ] A story can be generated from pasted article text using AI structured output.
+- [ ] AI output is validated before saving.
+- [ ] Generated plan includes modules, source paragraph references, and media suggestions.
+- [ ] Existing WordPress media can be searched.
+- [ ] Pexels image/video search works when configured.
+- [ ] Unsplash image search works when configured.
+- [ ] OpenAI image generation works when configured and approved.
+- [ ] Asset approval queue works.
+- [ ] Approved assets can be imported to WordPress media.
+- [ ] All 26 module types are recognized by the schema.
+- [ ] The all-module private test post renders all 26 module types on one page.
+- [ ] Core visual modules render properly.
+- [ ] Horizontal scrolly works on desktop.
+- [ ] Horizontal scrolly stacks on mobile.
+- [ ] Reduced motion disables or softens animations.
+- [ ] Shortcode render works.
+- [ ] Gutenberg dynamic block render works.
+- [ ] Gutenberg block supports wide/full alignment and links to story content and media editing.
+- [ ] Shortcode and linked Gutenberg mounts receive the mounted-story body class and editing routes.
+- [ ] Compose a local preview without credentials. Close it, verify the text remains and no post is created.
+- [ ] Compare phone/desktop, change the palette, add photography and toggle a suggested emphasis.
+- [ ] Insert the result between existing paragraphs. Verify both neighbours, undo, insert again and reopen. Only core blocks should remain.
+- [ ] Check a pasted title, H2, H3 sequence, links, lists, attributed quotes and tables. Check the contents links jump to unique headings.
+- [ ] With AI disabled, a direct AI request fails. Invalid suggestions cannot replace source text or add active content.
+- [ ] A blank mount excerpt uses the StoryEngine excerpt/social summary instead of rendered media credits.
+- [ ] A manually edited WordPress excerpt is preserved when the StoryEngine summary changes.
+- [ ] The live admin bar separates Edit story content, Replace story media, and Edit post/layout.
+- [ ] Private demo post creation works.
+- [ ] No generated content is auto-published.
+- [ ] Front-end output is scoped and does not damage the theme.
+- [ ] API keys are not exposed client-side.
+- [ ] Logs exist and redact secrets.
+- [ ] README explains setup, usage, and safety.
+- [ ] No fatal PHP errors or console errors in normal use.
